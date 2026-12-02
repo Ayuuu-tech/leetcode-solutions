@@ -1,24 +1,29 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-12-02",
   "totals": [
     {
       "difficulty": "All",
-      "count": 196
+      "count": 202
     },
     {
       "difficulty": "Easy",
-      "count": 80
+      "count": 82
     },
     {
       "difficulty": "Medium",
-      "count": 85
+      "count": 88
     },
     {
       "difficulty": "Hard",
-      "count": 31
+      "count": 32
     }
   ],
   "solved_today": [
-    "Count Non-Decreasing Subarrays After K Operations"
+    "4Sum",
+    "Two Sum II - Input Array Is Sorted",
+    "Trapping Rain Water",
+    "Best Time to Buy and Sell Stock",
+    "Product of Array Except Self",
+    "Find Pivot Index"
   ]
 }
