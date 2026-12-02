@@ -56,6 +56,7 @@
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0031-next-permutation) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0496-next-greater-element-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -170,4 +171,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
