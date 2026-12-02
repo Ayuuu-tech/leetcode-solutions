@@ -59,6 +59,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0496-next-greater-element-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [1094-car-pooling](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1094-car-pooling) |
+| [1109-corporate-flight-bookings](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -189,4 +190,5 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1094-car-pooling) |
+| [1109-corporate-flight-bookings](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
 <!---LeetCode Topics End-->
