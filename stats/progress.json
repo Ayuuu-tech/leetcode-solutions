@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "totals": [
     {
       "difficulty": "All",
-      "count": 202
+      "count": 206
     },
     {
       "difficulty": "Easy",
@@ -11,19 +11,14 @@
     },
     {
       "difficulty": "Medium",
-      "count": 88
+      "count": 91
     },
     {
       "difficulty": "Hard",
-      "count": 32
+      "count": 33
     }
   ],
   "solved_today": [
-    "4Sum",
-    "Two Sum II - Input Array Is Sorted",
-    "Trapping Rain Water",
-    "Best Time to Buy and Sell Stock",
-    "Product of Array Except Self",
-    "Find Pivot Index"
+    "Sort Items by Groups Respecting Dependencies"
   ]
 }
