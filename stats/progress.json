@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "totals": [
     {
       "difficulty": "All",
-      "count": 206
+      "count": 208
     },
     {
       "difficulty": "Easy",
-      "count": 82
+      "count": 83
     },
     {
       "difficulty": "Medium",
-      "count": 91
+      "count": 92
     },
     {
       "difficulty": "Hard",
@@ -19,6 +19,11 @@
     }
   ],
   "solved_today": [
-    "Sort Items by Groups Respecting Dependencies"
+    "Binary Search",
+    "Subarray Sum Equals K",
+    "Valid Anagram",
+    "Longest Repeating Character Replacement",
+    "Find All Anagrams in a String",
+    "Longest Substring Without Repeating Characters"
   ]
 }
