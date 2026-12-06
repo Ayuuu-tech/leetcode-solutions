@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "totals": [
     {
       "difficulty": "All",
-      "count": 208
+      "count": 214
     },
     {
       "difficulty": "Easy",
-      "count": 83
+      "count": 85
     },
     {
       "difficulty": "Medium",
-      "count": 92
+      "count": 95
     },
     {
       "difficulty": "Hard",
-      "count": 33
+      "count": 34
     }
   ],
   "solved_today": [
-    "Binary Search",
-    "Subarray Sum Equals K",
-    "Valid Anagram",
-    "Longest Repeating Character Replacement",
-    "Find All Anagrams in a String",
-    "Longest Substring Without Repeating Characters"
+    "Valid Arrangement of Pairs",
+    "Decode String",
+    "Asteroid Collision",
+    "Remove Nodes From Linked List",
+    "Implement Stack using Queues",
+    "Baseball Game"
   ]
 }
