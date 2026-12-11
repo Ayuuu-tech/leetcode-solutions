@@ -1,29 +1,24 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "totals": [
     {
       "difficulty": "All",
-      "count": 214
+      "count": 224
     },
     {
       "difficulty": "Easy",
-      "count": 85
+      "count": 88
     },
     {
       "difficulty": "Medium",
-      "count": 95
+      "count": 101
     },
     {
       "difficulty": "Hard",
-      "count": 34
+      "count": 35
     }
   ],
   "solved_today": [
-    "Valid Arrangement of Pairs",
-    "Decode String",
-    "Asteroid Collision",
-    "Remove Nodes From Linked List",
-    "Implement Stack using Queues",
-    "Baseball Game"
+    "Replace Elements in an Array"
   ]
 }
