@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "totals": [
     {
       "difficulty": "All",
-      "count": 224
+      "count": 232
     },
     {
       "difficulty": "Easy",
-      "count": 88
+      "count": 94
     },
     {
       "difficulty": "Medium",
-      "count": 101
+      "count": 103
     },
     {
       "difficulty": "Hard",
@@ -19,6 +19,11 @@
     }
   ],
   "solved_today": [
-    "Replace Elements in an Array"
+    "Build an Array With Stack Operations",
+    "Find All Numbers Disappeared in an Array",
+    "How Many Numbers Are Smaller Than the Current Number",
+    "Set Mismatch",
+    "Max Consecutive Ones",
+    "Shuffle the Array"
   ]
 }
