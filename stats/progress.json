@@ -1,29 +1,24 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "totals": [
     {
       "difficulty": "All",
-      "count": 232
+      "count": 240
     },
     {
       "difficulty": "Easy",
-      "count": 94
+      "count": 96
     },
     {
       "difficulty": "Medium",
-      "count": 103
+      "count": 108
     },
     {
       "difficulty": "Hard",
-      "count": 35
+      "count": 36
     }
   ],
   "solved_today": [
-    "Build an Array With Stack Operations",
-    "Find All Numbers Disappeared in an Array",
-    "How Many Numbers Are Smaller Than the Current Number",
-    "Set Mismatch",
-    "Max Consecutive Ones",
-    "Shuffle the Array"
+    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
   ]
 }
