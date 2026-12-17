@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "totals": [
     {
       "difficulty": "All",
-      "count": 240
+      "count": 241
     },
     {
       "difficulty": "Easy",
@@ -11,7 +11,7 @@
     },
     {
       "difficulty": "Medium",
-      "count": 108
+      "count": 109
     },
     {
       "difficulty": "Hard",
@@ -19,6 +19,6 @@
     }
   ],
   "solved_today": [
-    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
+    "Longest Arithmetic Sequence After Changing At Most One Element"
   ]
 }
