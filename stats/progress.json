@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "totals": [
     {
       "difficulty": "All",
-      "count": 241
+      "count": 242
     },
     {
       "difficulty": "Easy",
@@ -15,10 +15,10 @@
     },
     {
       "difficulty": "Hard",
-      "count": 36
+      "count": 37
     }
   ],
   "solved_today": [
-    "Longest Arithmetic Sequence After Changing At Most One Element"
+    "Minimum Cost to Divide Array Into Subarrays"
   ]
 }
