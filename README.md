@@ -66,6 +66,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Greedy
 |  |
@@ -186,6 +187,7 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -199,4 +201,9 @@
 | ------- |
 | [1094-car-pooling](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
