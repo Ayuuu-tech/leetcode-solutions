@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "totals": [
     {
       "difficulty": "All",
-      "count": 242
+      "count": 245
     },
     {
       "difficulty": "Easy",
-      "count": 96
+      "count": 98
     },
     {
       "difficulty": "Medium",
-      "count": 109
+      "count": 110
     },
     {
       "difficulty": "Hard",
@@ -19,6 +19,8 @@
     }
   ],
   "solved_today": [
-    "Minimum Cost to Divide Array Into Subarrays"
+    "Count Subarrays With Exactly Two Equal Endpoints",
+    "Sum of Subarray Extremum Ratios I",
+    "Check If String Is a Prefix of Array"
   ]
 }
