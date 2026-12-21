@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "totals": [
     {
       "difficulty": "All",
-      "count": 245
+      "count": 246
     },
     {
       "difficulty": "Easy",
@@ -15,12 +15,10 @@
     },
     {
       "difficulty": "Hard",
-      "count": 37
+      "count": 38
     }
   ],
   "solved_today": [
-    "Count Subarrays With Exactly Two Equal Endpoints",
-    "Sum of Subarray Extremum Ratios I",
-    "Check If String Is a Prefix of Array"
+    "Check if an Original String Exists Given Two Encoded Strings"
   ]
 }
