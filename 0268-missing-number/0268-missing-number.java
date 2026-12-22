@@ -1,18 +1,9 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        HashMap <Integer , Integer> map = new HashMap<>();
-        for(int i = 0 ; i<=nums.length ; i++){ 
-            map.put(i,1);
-        }
-        for(int i = 0 ;i<nums.length ; i++){
-            map.put(nums[i],0);
-            
-        }
-        for(int i = 0 ; i<=nums.length ; i++){ 
-            if(map.get(i) == 1){
-                return i;
-            }
-        }
-        return -1;
+        int n = nums.length ;
+        for(int i = 0 ; i<nums.length ; i++){
+            n = n^i^nums[i];
+        }   
+        return n;
     }
 }
