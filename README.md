@@ -61,6 +61,7 @@
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0031-next-permutation) |
+| [0119-pascals-triangle-ii](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -194,6 +195,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Heap (Priority Queue)
