@@ -29,6 +29,7 @@
 | [0009-palindrome-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [1201-ugly-number-iii](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2409-count-days-spent-together](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2409-count-days-spent-together) |
@@ -52,6 +53,7 @@
 | [0012-integer-to-roman](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -60,6 +62,7 @@
 | ------- |
 | [0031-next-permutation](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [1094-car-pooling](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
@@ -76,6 +79,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [1094-car-pooling](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -110,11 +114,13 @@
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 ## Tree
 |  |
