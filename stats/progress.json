@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "totals": [
     {
       "difficulty": "All",
-      "count": 253
+      "count": 254
     },
     {
       "difficulty": "Easy",
@@ -11,7 +11,7 @@
     },
     {
       "difficulty": "Medium",
-      "count": 112
+      "count": 113
     },
     {
       "difficulty": "Hard",
@@ -19,6 +19,6 @@
     }
   ],
   "solved_today": [
-    "Total Appeal of A String"
+    "Bulb Switcher"
   ]
 }
