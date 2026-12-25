@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "totals": [
     {
       "difficulty": "All",
-      "count": 254
+      "count": 255
     },
     {
       "difficulty": "Easy",
@@ -11,7 +11,7 @@
     },
     {
       "difficulty": "Medium",
-      "count": 113
+      "count": 114
     },
     {
       "difficulty": "Hard",
@@ -19,6 +19,6 @@
     }
   ],
   "solved_today": [
-    "Bulb Switcher"
+    "Bulb Switcher II"
   ]
 }
