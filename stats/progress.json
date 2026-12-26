@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "totals": [
     {
       "difficulty": "All",
-      "count": 255
+      "count": 256
     },
     {
       "difficulty": "Easy",
-      "count": 102
+      "count": 103
     },
     {
       "difficulty": "Medium",
@@ -19,6 +19,6 @@
     }
   ],
   "solved_today": [
-    "Bulb Switcher II"
+    "Toggle Light Bulbs"
   ]
 }
