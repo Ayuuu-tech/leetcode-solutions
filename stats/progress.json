@@ -1,24 +1,27 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "totals": [
     {
       "difficulty": "All",
-      "count": 259
+      "count": 263
     },
     {
       "difficulty": "Easy",
-      "count": 105
+      "count": 106
     },
     {
       "difficulty": "Medium",
-      "count": 115
+      "count": 117
     },
     {
       "difficulty": "Hard",
-      "count": 39
+      "count": 40
     }
   ],
   "solved_today": [
-    "Kth Distinct String in an Array"
+    "Sum of Subarray Ranges",
+    "Maximum Profit from Valid Topological Order in DAG",
+    "Resulting String After Adjacent Removals",
+    "Find Center of Star Graph"
   ]
 }
