@@ -117,6 +117,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
@@ -217,4 +218,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ayuuu-tech/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
