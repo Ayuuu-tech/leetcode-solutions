@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "totals": [
     {
       "difficulty": "All",
@@ -19,9 +19,6 @@
     }
   ],
   "solved_today": [
-    "Sum of Subarray Ranges",
-    "Maximum Profit from Valid Topological Order in DAG",
-    "Resulting String After Adjacent Removals",
-    "Find Center of Star Graph"
+    "First Bad Version"
   ]
 }
